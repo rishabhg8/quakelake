@@ -89,8 +89,8 @@ earthquake_analytics/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/earthquake-analytics.git
-cd earthquake_analytics
+git clone https://github.com/rishabhg8/quakelake.git
+cd quakelake
 ```
 
 ### 2. Install Dependencies
